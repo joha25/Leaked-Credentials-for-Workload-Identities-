@@ -1,0 +1,4 @@
+  "AadClientId": "7fbeb2da-9417-421d-ba81-a9eae8407bd3",
+  "AadSecret": "pYE8Q~ou_Cos5Lie5~SdGs2yGeZOo6gMd939_abx",
+  "AadTenantDomain": "progratek.onmicrosoft.com",
+  "AadTenantId": "902edbe3-0ff1-4606-9209-e2cf0791c190",
